@@ -1,0 +1,89 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@color/background_component"
+    tools:context=".MenuActivity">
+
+
+    <TextView
+        android:id="@+id/tituloApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MotoFast"
+        android:textSize="33sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.45"
+        android:includeFontPadding="false"
+        android:textColor="#BCC4E2"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginTop="-70dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+
+
+
+    <!-- logo-->
+    <ImageView
+        android:id="@+id/logoApp"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_marginBottom="32dp"
+        android:src="@drawable/vectormoto"
+        android:scaleType="centerInside"
+        />
+
+
+    <!-- btn registro -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSaludoApp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/black"
+        android:text="Bienvenido Registro Nuevo"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        app:cornerRadius="16dp"
+        app:iconPadding="8dp"
+        app:iconGravity="textStart"/>
+
+    <!-- Btnde inicio de sesió -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnIMCApp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/black"
+        android:text="Inicia Sesión"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        app:cornerRadius="16dp"
+        app:iconPadding="8dp"
+        app:iconGravity="textStart"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnChofer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Modo Chofer (Escanear NFC)"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/black"
+        android:textColor="@android:color/white"
+
+        app:cornerRadius="16dp"
+        android:layout_gravity="center" />
+
+
+
+</LinearLayout>
+
